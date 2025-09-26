@@ -1,4 +1,4 @@
-## Hi there 👋
+## DMU
 
 <!--
 **Ju-06/Ju-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
